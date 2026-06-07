@@ -12,15 +12,22 @@
 | Electronic Components (ESP32, Sensor, Driver) | 1 set | - | - | - | - | Approx. 0.50 MJ | 0.50000 |
 | **Total** |  |  |  |  |  |  | **0.64160 MJ** |
 
-Justification for Using Acrylic Sheet
+## Justification for Using Acrylic Sheet
 
 Acrylic sheet was selected as the primary material for the robot chassis due to the following reasons:
+
 Lightweight: Acrylic has a low density, which reduces the overall weight of the robot and improves mobility while lowering power consumption.
+
 High Strength and Durability: Despite being lightweight, acrylic provides sufficient strength and rigidity to support electronic components, motors, and sensors.
+
 Easy Fabrication: Acrylic can be easily cut, drilled, shaped, and assembled, making it suitable for prototype development and student projects.
+
 Corrosion Resistance: Unlike metals, acrylic does not rust or corrode, ensuring a longer service life with minimal maintenance.
+
 Cost-Effective: Acrylic sheets are readily available and economical, making them a practical choice for educational and engineering projects.
+
 Reusability and Recyclability: Acrylic components can be reused in future projects and recycled at the end of their life cycle, contributing to sustainability.
+
 Good Appearance: The transparent and smooth finish of acrylic provides a neat and professional appearance to the robot.
 
 Conclusion:
