@@ -73,3 +73,33 @@ Required torque:
 0.097 N·m
 
 Hence the selected motor is adequate.
+
+# B. Rack and Pinion Motor Calculations (60 RPM Motor)
+Assume:
+
+Load lifted/moved by rack = 0.5 kg
+Pinion radius = 1 cm = 0.01 m
+
+Load force:
+
+F=mg=0.5×9.81=4.905N
+
+Required torque:
+
+T=Fr=4.905×0.01=0.049N⋅m
+
+Applying FOS = 2:
+
+T
+design=0.098N⋅m
+
+##Motor Selection
+Selected motor:
+
+60 RPM DC Geared Motor
+
+Typical torque:1–5 N·m
+
+Required torque:0.098 N·m
+
+Hence the selected 60 RPM geared motor is sufficient for rack-and-pinion operation. 
