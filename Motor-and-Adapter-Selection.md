@@ -113,3 +113,12 @@ Hence the selected 60 RPM geared motor is sufficient for rack-and-pinion operati
 |60 RPM Rack Motor|500 mA|
 |2 Servos|1.0 A|
 |ESP32 + ESP32-CAM|400 mA|
+
+Total current:
+
+I
+total=1.2+0.5+1.0+0.4=3.1A
+
+Therefore a:
+
+7.4 V (2S) Li-ion Battery, 2500 mAh with 5 A discharge capability is suitable for the robot.
