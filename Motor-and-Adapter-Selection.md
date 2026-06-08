@@ -103,3 +103,12 @@ Typical torque:1–5 N·m
 Required torque:0.098 N·m
 
 Hence the selected 60 RPM geared motor is sufficient for rack-and-pinion operation. 
+
+# 7.2 Battery Selection
+## Motor Current Requirement
+|Device|Current|
+|------|-------|
+|4 × 150 RPM Motors|4 × 300 mA = 1.2 A|
+|60 RPM Rack Motor|500 mA|
+|2 Servos|1.0 A|
+|ESP32 + ESP32-CAM|400 mA|
