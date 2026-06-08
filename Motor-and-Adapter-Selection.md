@@ -78,6 +78,7 @@ Hence the selected motor is adequate.
 Assume:
 
 Load lifted/moved by rack = 0.5 kg
+
 Pinion radius = 1 cm = 0.01 m
 
 Load force:
@@ -93,7 +94,7 @@ Applying FOS = 2:
 T
 design=0.098N⋅m
 
-##Motor Selection
+## Motor Selection
 Selected motor:
 
 60 RPM DC Geared Motor
