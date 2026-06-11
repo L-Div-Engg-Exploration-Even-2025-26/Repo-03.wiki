@@ -105,20 +105,94 @@ Required torque:0.098 N·m
 
 Hence the selected 60 RPM geared motor is sufficient for rack-and-pinion operation. 
 
-# 7.2 Battery Selection
-## Motor Current Requirement
-|Device|Current|
-|------|-------|
-|4 × 150 RPM Motors|4 × 300 mA = 1.2 A|
-|60 RPM Rack Motor|500 mA|
-|2 Servos|1.0 A|
-|ESP32 + ESP32-CAM|400 mA|
+## 7.2 Battery Selection
 
-Total current:
+### Battery 1 (4S Li-ion Battery Pack for Mobile Robot)
 
-I
-total=1.2+0.5+1.0+0.4=3.1A
+**Connected Components:**
+- ESP32 Controller
+- L298N Motor Driver
+- Four DC Geared Motors
 
-Therefore a:
+**Current Consumption:**
+- 4 × DC Geared Motors: 4 × 300 mA = **1.20 A**
+- ESP32 Controller: **0.25 A**
+- L298N Driver Losses: **0.15 A**
 
-7.4 V (2S) Li-ion Battery, 2500 mAh with 5 A discharge capability is suitable for the robot.
+**Total Current:**
+
+
+\[
+I_{total1} = 1.20 + 0.25 + 0.15 = 1.60 \, \text{A}
+\]
+
+
+
+**Battery Specification:**
+- 14.8 V (4S) Li-ion Battery Pack
+- 2500 mAh capacity
+- 5 A discharge capability
+
+---
+
+### Battery 2 (12 V, 2 Ah Battery for Gripper and Vision System)
+
+**Connected Components:**
+- ESP32-CAM
+- Rack and Pinion Gear Motor
+- Two Servo Motors
+- Buck Converter Outputs
+
+**Current Consumption:**
+- Rack & Pinion Motor: **0.50 A**
+- 2 × Servo Motors: **1.00 A**
+- ESP32-CAM: **0.25 A**
+- Buck Converter Losses: **0.15 A**
+
+**Total Current:**
+
+
+\[
+I_{total2} = 0.50 + 1.00 + 0.25 + 0.15 = 1.90 \, \text{A}
+\]
+
+
+
+**Battery Specification:**
+- 12 V Battery Pack
+- 2 Ah capacity
+
+---
+
+### Estimated Operating Time
+
+**For 4S Battery:**
+
+
+\[
+t_1 = \frac{2500}{1600} = 1.56 \, \text{hours} \approx 94 \, \text{minutes}
+\]
+
+
+
+**For 12 V Battery:**
+
+
+\[
+t_2 = \frac{2000}{1900} = 1.05 \, \text{hours} \approx 63 \, \text{minutes}
+\]
+
+
+
+---
+
+### Battery Configuration Summary
+
+| Battery                  | Rating          | Connected Components                          |
+|--------------------------|-----------------|----------------------------------------------|
+| 4S Li-ion Battery Pack   | 14.8 V, 2500 mAh| ESP32, L298N, Four DC Drive Motors           |
+| 12 V Battery Pack        | 12 V, 2 Ah      | ESP32-CAM, Rack Motor, Two Servo Motors, Buck Converters |
+
+---
+
+✅ This configuration provides sufficient current capacity for **simultaneous robot movement, video streaming, and gripper operation**.
