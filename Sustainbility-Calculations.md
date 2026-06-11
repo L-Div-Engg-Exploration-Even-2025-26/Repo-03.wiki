@@ -12,23 +12,24 @@
 | Electronic Components (ESP32, Sensor, Driver,esp32cam) | 1 set | - | - | - | - | Approx. 0.50 MJ | 0.50000 |
 | **Total** |  |  |  |  |  |  | **0.64160 MJ** |
 
-## Justification for Using Acrylic Sheet
+## **Justification for Using Foam Board**
 
-Acrylic sheet was selected as the primary material for the robot chassis due to the following reasons:
+Foam board was selected as the primary material for the robot chassis due to the following reasons:
 
-Lightweight: Acrylic has a low density, which reduces the overall weight of the robot and improves mobility while lowering power consumption.
+**Lightweight:** Foam board has an extremely low weight, which significantly reduces the overall weight of the robot. This improves mobility, reduces motor load, and decreases power consumption.
 
-High Strength and Durability: Despite being lightweight, acrylic provides sufficient strength and rigidity to support electronic components, motors, and sensors.
+**Adequate Strength for Prototyping:** Although lightweight, foam board provides sufficient rigidity and structural support for mounting electronic components, sensors, and small motors in prototype robots.
 
-Easy Fabrication: Acrylic can be easily cut, drilled, shaped, and assembled, making it suitable for prototype development and student projects.
+**Easy Fabrication:** Foam board can be easily cut, shaped, drilled, and assembled using simple tools, making it highly suitable for student projects and rapid prototype development.
 
-Corrosion Resistance: Unlike metals, acrylic does not rust or corrode, ensuring a longer service life with minimal maintenance.
+**Cost-Effective:** Foam board is inexpensive and readily available, making it an economical choice for educational and research-based robotic applications.
 
-Cost-Effective: Acrylic sheets are readily available and economical, making them a practical choice for educational and engineering projects.
+**Electrical Insulation:** Foam board is a non-conductive material, which helps prevent accidental short circuits and improves the safety of electronic assemblies.
 
-Reusability and Recyclability: Acrylic components can be reused in future projects and recycled at the end of their life cycle, contributing to sustainability.
+**Easy Modification and Repair:** Design changes can be quickly implemented, and damaged sections can be replaced with minimal effort and cost.
 
-Good Appearance: The transparent and smooth finish of acrylic provides a neat and professional appearance to the robot.
+**Good Surface Finish:** Foam board provides a smooth and clean surface for mounting components and gives the robot a neat and professional appearance.
 
-Conclusion:
-Acrylic sheet is an ideal material for the robot chassis because it offers a balance of lightweight construction, durability, ease of manufacturing, cost-effectiveness, and sustainability. These properties help improve the robot's performance while minimizing environmental impact.
+**Environmentally Friendly:** Many foam boards can be reused for multiple projects and recycled depending on the material type, helping to reduce waste.
+
+**Conclusion:** Foam board is an ideal material for the robot chassis because it offers lightweight construction, ease of fabrication, low cost, electrical insulation, and sufficient strength for prototype applications. These properties improve the robot's performance while making the design process simple, economical, and suitable for educational projects.
